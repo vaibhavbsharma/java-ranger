@@ -19,7 +19,7 @@
 #target=svcomp.double2long.Main
 #target=svcomp.InsertionSort_FunSat01.Main
 #target=svcomp.MergeSortIterative_FunSat02.Main
-#target=svcomp.StaticCharMethods05.Main
+target=svcomp.StaticCharMethods05.Main
 #target=svcomp.Tsp_FunSat01.Main
 #target=svcomp.VeritestingPerf.Main
 #target=svcomp.MergeSortIterative_FunUnsat01.Main
@@ -84,7 +84,7 @@
 #target=svcomp.StaticCharMethods02.Main
 #target=svcomp.BellmanFordFunUnsat02.Main
 #target=svcomp.array1.Main
-#target=svcomp.coral48.Main
+#target=svcomp.coral66.Main
 #target=svcomp.ExSymExeD2L_false.Main
 #target=svcomp.arraylength1.Main
 #target=svcomp.array1.Main
@@ -92,7 +92,7 @@
 #target=svcomp.assert22.Main
 #target=svcomp.MergeSortIterative_MemSat01.Main
 #target=svcomp.StringValueOf06.Main
-#target=svcomp.checkfieldmethod.Main
+target=svcomp.checkfieldmethod.Main
 #target=svcomp.checkfieldcomp.Main
 #target=svcomp.DiskBasedCache.Main
 #target=svcomp.apachecli_eqchk.Main
@@ -112,12 +112,13 @@
 #target=svcomp.StringLengthFalseAlarm01.Main
 #target=svcomp.charatcg.Main
 #target=svcomp.leakA.Main
-target=svcomp.StringLengthFalseAlarm02.Main
+#target=svcomp.StringLengthFalseAlarm02.Main
+#target=svcomp.TreeUtil_false.Main
 
 ###### runtime-exception
-search.multiple_errors=true
-targetProperty=runtime-exception
-#targetProperty=validity
+#search.multiple_errors=true
+#targetProperty=runtime-exception
+targetProperty=validity
 
 classpath=${jpf-symbc}/build/examples,${jpf-symbc}/lib/com.ibm.wala.util-1.4.4-SNAPSHOT.jar
 #symbolic.dp=z3
